@@ -1,0 +1,17 @@
+{
+  "train_order": "c5fe88c22c38790d4794f31e956eb36254fe93476ff836ecbae6ae39db4d4e57",
+  "answers": {
+    "light": "2d57fad209e1cfe11566cb3d3ac8a1eccdecd854441ca6329e988f72226ff9a0",
+    "heavy": "74e38b2e01a07cbfeb5948e93b3f8981b3b088cdb2dd1c8006047781832df693"
+  },
+  "data": {
+    "train.csv": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70",
+    "val.csv": "19d424038a373db9539ddcbbd61371c309a034bc66d46dbd2610403ff60823e6",
+    "test.csv": "65e360217585efa520e1ac7959b6d2a3fab107ea40c38950f76c11f5089b3d4c"
+  },
+  "archive": "fd01547316c90b6f57f18a015ae4ba2ca44b72132365900a5c03c6a5cfcd7a73",
+  "adapters": {
+    "train": "222485d92cd2d08e5a5a7928d50f922781df89a5446e69340ed7859e579accf7",
+    "final": "daed7e2f577ae51dbcb3f668646d5471eaec3a10d9a8314bceec3d9b779ee70e"
+  }
+}

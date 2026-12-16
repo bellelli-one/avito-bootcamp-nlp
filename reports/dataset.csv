@@ -1,0 +1,11 @@
+split,vertical,rows,duplicate_rows,NONE,NONE_share,NONE_buyer_digit,price,price_without_digits
+train,Goods,4974,0,3053,61.3792%,896,1921,11
+train,Realty,4556,1,3217,70.6102%,830,1339,22
+train,Services,4356,6,3796,87.1442%,2162,560,7
+train,Transport,5990,3,3032,50.6177%,767,2958,37
+train,all,19876,10,13098,65.8986%,4655,6778,77
+val,Goods,908,0,593,65.3084%,166,315,3
+val,Realty,687,0,530,77.1470%,135,157,3
+val,Services,593,0,546,92.0742%,279,47,0
+val,Transport,1433,0,688,48.0112%,160,745,7
+val,all,3621,0,2357,65.0925%,740,1264,13

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="792" viewBox="0 0 1120 792" role="img" aria-labelledby="title desc">
+  <title id="title">Архитектура ruRoBERTa-large, версия v5</title>
+  <desc id="desc">Диалог разбивается на окна. Кандидаты берутся только из реплик покупателя. Первый извлекатель оценивает их во всех категориях. В Goods и Transport до трёх сумм сравнивает CatBoost. В Realty сохраняется ответ первого извлекателя. В Services его оценки объединяются с оценками второго извлекателя, а классификатор роли суммы корректирует уверенность в ответе. На выходе дословная цена или NONE.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #f3f6ff; text-anchor: middle; }
+    .heading { font-size: 30px; font-weight: bold; }
+    .label { font-size: 23px; font-weight: bold; }
+    .note { font-size: 21px; fill: #cadaee; }
+    .tag { font-size: 17px; font-weight: bold; letter-spacing: 1.1px; }
+    .mint { fill: #5cf1ca; }
+    .apricot { fill: #ffbe92; }
+    .box { fill: #1c2c44; stroke: #425b74; stroke-width: 1.5; }
+    .edge { stroke: #87adca; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .accent { stroke: #ffbe92; }
+  </style>
+  <rect width="1120" height="792" rx="22" fill="#121d31"/>
+  <text x="560" y="52" class="heading">ruRoBERTa-large · v5</text>
+  <!-- All messages provide context. Only buyer spans can be answers. -->
+  <rect x="32" y="80" width="1056" height="92" rx="14" class="box"/>
+  <g transform="translate(62 106)" class="edge">
+    <path d="M1 3h37v25H16L6 36v-8H1z M45 13h8v26h-6v8l-10-8H25"/>
+    <path d="M10 12h19M10 19h12"/>
+  </g>
+  <text x="302" y="119" class="label">Диалог и категория</text>
+  <text x="302" y="148" class="note">Окна по 384 токена</text>
+  <path class="edge" d="M476 126h63m-9-9 9 9-9 9"/>
+  <text x="804" y="119" class="label">Кандидаты на ответ</text>
+  <text x="804" y="148" class="note">Суммы из реплик покупателя</text>
+  <!-- Two QA ensembles. Only Services uses both sets of scores. -->
+  <path class="edge" d="M359 173v41m-7-8 7 8 7-8"/>
+  <path class="edge accent" d="M897 173v41m-7-8 7 8 7-8"/>
+  <rect x="32" y="220" width="654" height="130" rx="14" fill="#15383e" stroke="#388777" stroke-width="1.5"/>
+  <rect x="706" y="220" width="382" height="130" rx="14" fill="#362d34" stroke="#976c58" stroke-width="1.5"/>
+  <text x="359" y="254" class="tag mint">ВСЕ КАТЕГОРИИ · 5 ФОЛДОВ</text>
+  <text x="359" y="291" class="label">ruRoBERTa-large + QA-голова</text>
+  <text x="359" y="324" class="note">Заморожены эмбеддинги и 8 нижних слоёв</text>
+  <text x="897" y="254" class="tag apricot">ТОЛЬКО SERVICES · 5 ФОЛДОВ</text>
+  <text x="897" y="291" class="label">ruRoBERTa-large + QA-голова</text>
+  <text x="897" y="324" class="note">Обучаются все слои</text>
+  <g class="edge">
+    <path d="M359 351v34H198q-8 0-8 8v22m-7-8 7 8 7-8"/>
+    <path d="M359 385h161q8 0 8 8v22m-7-8 7 8 7-8"/>
+    <path d="M520 385h275q8 0 8 8v22m-7-8 7 8 7-8"/>
+    <path class="accent" d="M991 351v64m-7-8 7 8 7-8"/>
+  </g>
+  <g fill="#87adca"><circle cx="359" cy="385" r="4"/><circle cx="520" cy="385" r="4"/></g>
+  <!-- Per-category decision. -->
+  <rect class="box" x="32" y="422" width="316" height="236" rx="14"/>
+  <rect class="box" x="370" y="422" width="316" height="236" rx="14"/>
+  <rect class="box" x="706" y="422" width="382" height="236" rx="14"/>
+  <path d="M32 481H348 M370 481H686 M706 481H1088" stroke="#425b74" stroke-width="1.5"/>
+  <text x="190" y="460" class="label mint">Goods · Transport</text>
+  <text x="528" y="460" class="label mint">Realty</text>
+  <text x="897" y="460" class="label apricot">Services</text>
+  <text x="190" y="527" class="label">CatBoost</text>
+  <text x="190" y="562" class="note">Ранжирует до трёх</text>
+  <text x="190" y="589" class="note">лучших сумм.</text>
+  <text x="190" y="625" class="note">Ответ NONE сохраняется.</text>
+  <text x="528" y="527" class="label">Выбор QA-головы</text>
+  <text x="528" y="562" class="note">Если лучшая оценка</text>
+  <text x="528" y="589" class="note">выше нуля, берём цену.</text>
+  <text x="528" y="625" class="note">Иначе возвращаем NONE.</text>
+  <text x="897" y="515" class="label">Взвешенная сумма оценок</text>
+  <text x="897" y="545" class="note">Поправка на число кандидатов</text>
+  <path class="edge accent" d="M897 559v20m-6-7 6 7 6-7"/>
+  <text x="897" y="608" class="label">Классификатор 9 ролей</text>
+  <text x="897" y="636" class="note">Уточняет уверенность в ответе</text>
+  <path class="edge" d="M190 659v41m-7-8 7 8 7-8 M528 659v41m-7-8 7 8 7-8 M897 659v41m-7-8 7 8 7-8"/>
+  <rect x="32" y="706" width="1056" height="62" rx="14" fill="#20354b" stroke="#425b74"/>
+  <text x="560" y="745" class="label">Дословная цена покупателя или <tspan class="mint">NONE</tspan></text>
+</svg>

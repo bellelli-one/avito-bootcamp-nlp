@@ -1,0 +1,11 @@
+split,vertical,n,T,none,first,second,third,unavailable,no_options,trainable
+train,Goods,4974,1928,3046,1821,83,9,15,2082,2880
+train,Transport,5987,2960,3027,2839,84,14,23,2231,3733
+train,Realty,4555,1343,3212,1255,63,4,21,2296,2238
+train,Services,4350,561,3789,496,43,8,14,1525,2811
+train,macro,19866,6792,13074,6411,273,35,73,8134,11662
+val,Goods,908,315,593,303,8,1,3,415,
+val,Transport,1433,745,688,719,17,3,6,522,
+val,Realty,687,157,530,148,6,0,3,387,
+val,Services,593,47,546,42,2,0,3,244,
+val,macro,3621,1264,2357,1212,33,4,15,1568,

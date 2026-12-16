@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="title desc">
+  <title id="title">У одного и того же числа разные роли</title>
+  <desc id="desc">Два придуманных примера. На прошлый запуск ушло 8к — NONE. На новый запуск выделю 8к — 8к.</desc>
+  <rect width="1120" height="244" rx="20" fill="#121d31"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#c6d3e6" font-weight="bold" font-size="16" letter-spacing="2">
+      <text x="40" y="46">01 / ПРОШЛЫЕ РАСХОДЫ</text>
+      <text x="602" y="46">02 / СВОЙ БЮДЖЕТ</text>
+    </g>
+    <path d="M560 35V209" stroke="#394a64" stroke-width="1.5"/>
+    <g fill="#20324c">
+      <path d="M40 89Q40 70 59 70H494Q513 70 513 89V116Q513 135 494 135H62L40 146Z"/>
+      <path d="M602 89Q602 70 621 70H1056Q1075 70 1075 89V116Q1075 135 1056 135H624L602 146Z"/>
+    </g>
+    <g font-size="26" fill="#f3f6ff">
+      <text x="60" y="111">На прошлый запуск ушло <tspan fill="#ffbe92" font-weight="bold">8к</tspan>.</text>
+      <text x="622" y="111">На новый запуск выделю <tspan fill="#5cf1ca" font-weight="bold">8к</tspan>.</text>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="24">
+      <text x="40" y="201" fill="#b5c7df">target_price <tspan fill="#ffbe92" font-weight="bold">→ NONE</tspan></text>
+      <text x="602" y="201" fill="#b5c7df">target_price <tspan fill="#5cf1ca" font-weight="bold">→ 8к</tspan></text>
+    </g>
+  </g>
+</svg>

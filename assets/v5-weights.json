@@ -1,0 +1,62 @@
+{
+  "full/0/layers.safetensors": {
+    "bytes": 1417296752,
+    "sha256": "992f1ed292e3adbd8dd935c6db70b6a68ebadca21b7e2603abc88ce8513dd502"
+  },
+  "full/1/layers.safetensors": {
+    "bytes": 1417296752,
+    "sha256": "216e719448167d3381fcf0b6fa1ffb3f5f943e07d871b8483eabf0cb9a2fef1f"
+  },
+  "full/2/layers.safetensors": {
+    "bytes": 1417296752,
+    "sha256": "e5e4bcd9c77031d2ddb70f5f1675b20f537339baea0db6de658f6a9e1cd11936"
+  },
+  "full/3/layers.safetensors": {
+    "bytes": 1417296752,
+    "sha256": "393ea338be8cf4fd72b05c6cdfb57b1e9dd0b665494d3256e6aa2f20ab76217e"
+  },
+  "full/4/layers.safetensors": {
+    "bytes": 1417296752,
+    "sha256": "8614f2b5d2cc71be03e6a2b1fd99f39b505566243cd589df922bd3b5731141cb"
+  },
+  "qa/0/layers.safetensors": {
+    "bytes": 806198024,
+    "sha256": "c92c56359582cd3eb01813d28122a9a4f8ee04be906642fc724cccfdc9fb609d"
+  },
+  "qa/1/layers.safetensors": {
+    "bytes": 806198024,
+    "sha256": "cb8de529d0cdcf19808522e3bbc69ecd42e6a4910dbd30c09807fcfcff069658"
+  },
+  "qa/2/layers.safetensors": {
+    "bytes": 806198024,
+    "sha256": "4a378b20ac9eeeaf78686a856887dc24ce2c630f1318d2ce0fda085fd4804634"
+  },
+  "qa/3/layers.safetensors": {
+    "bytes": 806198024,
+    "sha256": "4d358f1f61b7e1a8d7ff104b26d80f6529479f2d270635cd5ff76f1a30c12b2b"
+  },
+  "qa/4/layers.safetensors": {
+    "bytes": 806198024,
+    "sha256": "dd430af7458c6ccc8b76a4574aae4572f74c67bab88f3fb894591487c83485ea"
+  },
+  "semantic/fold0.safetensors": {
+    "bytes": 305500436,
+    "sha256": "c07d7bc2eafb0335ede9896f64bdd41f935dbd4e3ec8ec6831376aa5da011d3c"
+  },
+  "semantic/fold1.safetensors": {
+    "bytes": 305500436,
+    "sha256": "7be29408229011b3744a6e48cd1dc32ae677c83ebbb9f749e23394494cc80de0"
+  },
+  "semantic/fold2.safetensors": {
+    "bytes": 305500436,
+    "sha256": "37ac3d3da3ae8d360146fb5c367086e71b307702106896170cf8d41b5318d5ed"
+  },
+  "semantic/fold3.safetensors": {
+    "bytes": 305500436,
+    "sha256": "e3524d0cc8f08c54b3794dc031cb807be8fd652afff57673fccf73384661939a"
+  },
+  "semantic/fold4.safetensors": {
+    "bytes": 305500436,
+    "sha256": "6ffa837ea4313820b72ef3c78c82937fdd212aa395c32b6557e76a06572cd8cc"
+  }
+}
