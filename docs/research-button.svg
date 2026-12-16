@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="68" viewBox="0 0 420 68" role="img" aria-labelledby="title">
+  <title id="title">Подробнее об исследовании</title>
+  <rect x="1" y="1" width="418" height="66" rx="13" fill="#121d31" stroke="#388777" stroke-width="2"/>
+  <g fill="none" stroke="#5cf1ca" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 26c-4-3-8-3-13-2v20c5-1 9-1 13 2 4-3 8-3 13-2V24c-5-1-9-1-13 2v20"/>
+    <path d="M374 34h21m-8-8 8 8-8 8"/>
+  </g>
+  <text x="210" y="41" textLength="288" lengthAdjust="spacingAndGlyphs" text-anchor="middle" fill="#f3f6ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold">Подробнее об исследовании</text>
+</svg>
